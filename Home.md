@@ -1,0 +1,16 @@
+Welcome to the ADI_Capella wiki!
+
+### Using Capella as documentation
+* Capella general spirit
+* ROS to Capella convention
+* Easy navigation inside Capella
+
+### Performing maintenance on the Capella model
+* Adding new nodes/topic
+* Organizing nodes in motherfunctions
+
+### Merging ADI Capella model with the RCVE Capella model
+* General merging technique
+* Turn a Capella Project into a library
+* Manage references to libraries
+* Using REC/RPL to import element from the library
