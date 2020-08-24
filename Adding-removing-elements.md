@@ -8,16 +8,16 @@ However, deleting an element from a diagram **does not delete that element from 
 * Delete from Model (double red cross on the toolbar)
 Even if the names are quite explicit, "Delete from Model" remove completely the element. Hopefully, Capella will warn you about it and about all the aftermath of your deletion (unlinked function exchanges, child function...).
 
-![](images/Deletion.png)
+![](images/deletion.png)
 
 In the example above, a /listener node is being deleted from the model.
 
 ### Differences between creating and importing a LF/LC
 The main tool to use to add or import element from the model is the palette on the right side of the screen. The palette is different from each type of diagram.
 
-![](images/Palette.png)
+![](images/LAB_palette.png)
 
 The above palette is the one for the Logical Architecture Blank, mainly used to document the project. Each category (component and function) is divided between two groups : the Capella element and some crossed out circle. Both add an element to the diagram, but only the actual element icon is adding a **new** element to the model. Indeed, the crossed out circle is only importing an element that is already in the model. That is extremely important if you want to link an existing logical function with a completely new one.
 To add existing component to the diagram, by clicking the import methods and then clicking on a container, Capella will propose the elements that are stored in the model in that container. Just chose the element(s) that is (are) needed, as shown below.
 
-![](images/Import.png)
+![](images/import.png)
