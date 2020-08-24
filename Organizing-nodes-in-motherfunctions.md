@@ -13,4 +13,6 @@ To group both listeners under a single motherfunction, another function should b
 
 After that, while importing functions in a LAB, Capella will propose to add the new motherfunction as any other function. All the functional exchanges contained inside will be displayed automatically if it can be.
 
-Note : the only visual difference between a motherfunction and a leaf function in a LAB is that the motherfunction is written in italic. To improve that difference, the convention has been chosen to fill the motherfunction with a darker green (right-click > Format > Fill > green).                                                                                      
+### Note
+1. The only visual difference between a motherfunction and a leaf function in a LAB is that the motherfunction is written in italic. To improve that difference, the convention has been chosen to fill the motherfunction with a darker green (right-click > Format > Fill > green).
+2. The same idea (motherfunction containing child function thanks to LFBD) exist for component in LCBD (Logical Component BreakDown). In there, every logical component in the model is displayed, and can be linked together with the "Contained in" relation.                                                                                      
