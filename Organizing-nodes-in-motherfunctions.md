@@ -5,11 +5,11 @@ That sorting is done in the Logical Function BreakDown diagram (LFBD). That diag
 This diagram is a little bit different from a LAB. Indeed there, **every logical function** must appear on that diagram. That means that you cannot "delete from diagram" any of the functions displayed there. Moreover, every function in the model are automatically created in that file.
 Here is the LFBD of the three nodes (/talker, /listener, /listener2) before any mother function is created.
 
-image
+![](images/LFBD.png)
 
 To group both listeners under a single motherfunction, another function should be created. Then, using the palette, both child functions should be "contained in" the mother function.
 
-image
+![](images/LFBD2.png)
 
 After that, while importing functions in a LAB, Capella will propose to add the new motherfunction as any other function. All the functional exchanges contained inside will be displayed automatically if it can be.
 
