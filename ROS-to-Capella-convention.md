@@ -12,9 +12,25 @@ Pascal Roques, same chapter :
 
 Again, this seems to correspond to topic.
 
+### Basic example
+Looking at the rqt_graph, we have one /talker node publishing on two topics on which /listener has subscribed.
+The transposition in Capella is clear :
+
+image
+
+Please note that, nonetheless, that representation is not flawless. If TopicA was listened by another node (/listener2), the functional exchanges must be duplicated from /talker to /listener2.
+
 ### MotherFunction
 The definition of MotherFunction is less clear than FE and LC. The choice as been made to group some nodes into a motherfunction : the purpose of that is only to display a clearer representation.
 
 ### Logical Component (LC) and Component Exchange (CE)
 Functions are also grouped in logical Component. Although those nodes are separated physically, there is a logical distinctions between  them. For instance, a logical function could belong to Autoware or to the safety channel, meanwhile there are still physically running on the same computer.
 This distinction leads to communication between component. This is represented with Component Exchanges.
+
+### Complete example
+If /talker is part of the reception part of the project, whereas /listener1 and /listener2 are the first nodes of the "processing command" part, it can be modeled as :
+
+image
+
+Two logical components appeared, to underline the difference between the reception and the processing, along with a component exchange "data received". The colored dotted lines represent the allocation of the functional exchanges on a specific component exchange. TopicA is for instance realized by the CE "data received".
+Note that as /listener1 and /listener2 have been grouped into "Listener´s nodes", all three topics goes into that motherfunction. But as /TopicA is redundant, we could consider to hide that FE.
