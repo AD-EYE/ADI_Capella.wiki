@@ -10,7 +10,7 @@ All three parts are not linked to the ADI files and could be useful for any Cape
 
 ### Performing maintenance on the Capella model
 * [Adding or removing elements](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Adding-or-removing-elements) (using LAB)
-* Organizing nodes in motherfunctions (using LFBD)
+* [Organizing nodes in motherfunctions](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Organizing-nodes-in-motherfunctions) (using LFBD)
 
 ### Merging ADI Capella model with the RCVE Capella model
 * General merging technique
