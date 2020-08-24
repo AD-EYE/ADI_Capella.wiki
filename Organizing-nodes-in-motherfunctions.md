@@ -1,0 +1,16 @@
+At some point, even in a single component, there are a lot of functions (here nodes). It is way clearer to group then under motherfunction.
+That sorting is done in the Logical Function BreakDown diagram (LFBD). That diagram already exist in the ADI project, but it can be created as any other diagrams from the Capella Activity explorer.
+
+### The LFBD diagram
+This diagram is a little bit different from a LAB. Indeed there, **every logical function** must appear on that diagram. That means that you cannot "delete from diagram" any of the functions displayed there. Moreover, every function in the model are automatically created in that file.
+Here is the LFBD of the three nodes (/talker, /listener, /listener2) before any mother function is created.
+
+image
+
+To group both listeners under a single motherfunction, another function should be created. Then, using the palette, both child functions should be "contained in" the mother function.
+
+image
+
+After that, while importing functions in a LAB, Capella will propose to add the new motherfunction as any other function. All the functional exchanges contained inside will be displayed automatically if it can be.
+
+Note : the only visual difference between a motherfunction and a leaf function in a LAB is that the motherfunction is written in italic. To improve that difference, the convention has been chosen to fill the motherfunction with a darker green (right-click > Format > Fill > green).                                                                                      
