@@ -34,4 +34,4 @@ If /talker is part of the reception part of the project, whereas /listener1 and 
 ![](images/CompleteExample.png)
 
 Two logical components appeared, to underline the difference between the reception and the processing, along with a component exchange "data received". The colored dotted lines represent the allocation of the functional exchanges on a specific component exchange. TopicA is for instance realized by the CE "data received".
-Note that as /listener1 and /listener2 have been grouped into "Listener´s nodes", all three topics goes into that motherfunction. But as /TopicA is redundant, we could consider to hide that FE.
+Note that as /listener1 and /listener2 have been grouped into "Listener´s nodes", all three topics goes into that motherfunction (name written in italic). But as /TopicA is redundant, we could consider to hide that FE.
