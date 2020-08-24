@@ -16,7 +16,7 @@ Again, this seems to correspond to topic.
 Looking at the rqt_graph, we have one /talker node publishing on two topics on which /listener has subscribed.
 The transposition in Capella is clear :
 
-image
+![](images/BasicExample.png)
 
 Please note that, nonetheless, that representation is not flawless. If TopicA was listened by another node (/listener2), the functional exchanges must be duplicated from /talker to /listener2.
 
@@ -30,7 +30,7 @@ This distinction leads to communication between component. This is represented w
 ### Complete example
 If /talker is part of the reception part of the project, whereas /listener1 and /listener2 are the first nodes of the "processing command" part, it can be modeled as :
 
-image
+![](images/CompleteExample.png)
 
 Two logical components appeared, to underline the difference between the reception and the processing, along with a component exchange "data received". The colored dotted lines represent the allocation of the functional exchanges on a specific component exchange. TopicA is for instance realized by the CE "data received".
 Note that as /listener1 and /listener2 have been grouped into "Listener´s nodes", all three topics goes into that motherfunction. But as /TopicA is redundant, we could consider to hide that FE.
