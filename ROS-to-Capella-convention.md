@@ -3,11 +3,13 @@ At the logical level where the project is currently modeled, it is relevant to c
 ### Logical Function (LF)
 According to "Model-based System and Architecture Engineering with the Arcadia Method" by Pascal Roques (chapter 4):
 > A function is an action, an operation or a service performed by one of the key players (actors), the system or one of its components, contributing to its behavior.
+
 Thus the choice has been made to associate at the logical architecture layer nodes (from ROS) and logical functions (from Capella). Nonetheless, this is only true inside the ADI system, where such nodes exist. A logical functions outside ADI ("drive manually" for instance, in an external actor such as the driver) has no meaning as a node, but is still "an operation or a service performed by one of the key players".
 
 ### Functional Exchanges (FE)
 Pascal Roques, same chapter :
 > The outputs produced by a function are likely to be necessary to other functions, and its inputs may originate from the outputs of one or several other functions, and so on. These “producer to consumer” relationships between functions, called functional exchanges, thus gradually constitute a graph of functional dependencies or graph of data streams (commonly called “dataflow”), which constitute the first of the functional views under consideration.
+
 Again, this seems to correspond to topic.
 
 ### MotherFunction
