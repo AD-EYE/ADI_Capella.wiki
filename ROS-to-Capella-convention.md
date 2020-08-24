@@ -26,6 +26,7 @@ The definition of MotherFunction is less clear than FE and LC. The choice as bee
 ### Logical Component (LC) and Component Exchange (CE)
 Functions are also grouped in logical Component. Although those nodes are separated physically, there is a logical distinctions between  them. For instance, a logical function could belong to Autoware or to the safety channel, meanwhile there are still physically running on the same computer.
 This distinction leads to communication between component. This is represented with Component Exchanges.
+Please also note that a logical function cannot exist outside a Logical component.
 
 ### Complete example
 If /talker is part of the reception part of the project, whereas /listener1 and /listener2 are the first nodes of the "processing command" part, it can be modeled as :
