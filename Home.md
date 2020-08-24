@@ -6,7 +6,7 @@ Welcome to the ADI_Capella wiki!
 * [Easy navigation inside Capella](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Easy-navigation-inside-Capella)
 
 ### Performing maintenance on the Capella model
-* Adding new nodes/topic
+* [Adding or removing elements](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Adding-or-removing-elements)
 * Organizing nodes in motherfunctions
 
 ### Merging ADI Capella model with the RCVE Capella model
