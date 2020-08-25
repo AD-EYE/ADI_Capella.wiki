@@ -13,5 +13,4 @@ All three parts are not linked to the ADI files and could be useful for any Cape
 * [Organizing nodes in motherfunctions](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Organizing-nodes-in-motherfunctions) (using LFBD)
 
 ### Merging ADI Capella model with the RCVE Capella model
-* General merging techniques
-* Capella Diff/Merge tool
+* [General merging techniques](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Merging-general-techniques)
