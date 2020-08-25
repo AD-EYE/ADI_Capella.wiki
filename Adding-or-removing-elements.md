@@ -21,3 +21,8 @@ The above palette is the one for the Logical Architecture Blank, mainly used to 
 To add existing component to the diagram, by clicking the import methods and then clicking on a container, Capella will propose the elements that are stored in the model in that container. Just chose the element(s) that is (are) needed, as shown below.
 
 ![](images/import.png)
+
+### Working diagram / documentation diagram
+The tricky part of editing the model is that it has to be done in diagrams, as said above. However, diagrams are used as documentation, and so it might be inappropriate to modify to much one of those just to add/edit/remove some elements.
+
+The solution is to create an auxiliary diagram on which you can easily work. There, relevant components and functions can be imported using the palette so that it create the necessary workspace for the addition/edition. By doing so, elements will be added to the model and then can be used anywhere else. After that, the modified diagram can just be deleted if it is not relevant enough for the documentation, as long as the element that have been modified stay in the Capella model.
