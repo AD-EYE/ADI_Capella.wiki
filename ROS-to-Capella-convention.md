@@ -1,4 +1,4 @@
-At the logical level where the project is currently modeled, it is relevant to compare the documentation to an rqt_graph. Indeed, all the nodes should be displayed, as well as their exchanges, that is to say their topics. Then, once the model is complete, it is easy to group nodes into motherfunctions (as it is down with namespace in the rqt) to keep a good readability.
+At the logical level where the project is currently modeled, it is relevant to compare the documentation to an rqt_graph. Indeed, all the nodes should be displayed, as well as their exchanges, that is to say their topics. Then, once the model is complete, it is easy to group nodes into motherfunctions (as it is done with namespace in the rqt) to keep a good readability.
 
 ### Logical Function (LF)
 According to "Model-based System and Architecture Engineering with the Arcadia Method" by Pascal Roques (chapter 4):
