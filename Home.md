@@ -5,6 +5,7 @@ All three parts are not linked to the ADI files and could be useful for any Cape
 
 ### Using Capella as documentation
 * [Capella general spirit](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Capella-general-spirit)
+* [Capella definitions](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Capella-definitions)
 * [ROS to Capella convention](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/ROS-to-Capella-convention)
 * [Easy navigation inside Capella](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Easy-navigation-inside-Capella)
 
