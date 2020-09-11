@@ -15,7 +15,7 @@ the system”.
 ## FUNCTIONAL ANALYSIS 
 * **Function** : A function is an action, an operation or a service performed by one of the key players (actors), the system or one of its components, contributing to its behavior. (chap. 4)
 
-Personal note : According to what perspective they are in, Functions are called Logical Functions (Logical Architecture), System Functions (System needs analysis), Physical functions (Physical Architecture)... but they do not have the same properties ... Same for Logical Component, Physical component ...
+Personal note : According to what perspective they are in, Functions are called Logical Functions (Logical Architecture), System Functions (System needs analysis), Physical functions (Physical Architecture)... but they do not have the same properties ... Same for Logical Component, Physical component ... Looking at the tables given chapter 23 (or at the end of this wiki) is strongly advised.
 
 
 * **Functional exchanges** : Functional exchanges assume explicit exchanges, whose nature is expressed through their name, between producer and consumer functions. A functional exchange is a possible interaction between a source function and a destination function, likely to transmit exchange items through their output and input ports, respectively.
@@ -45,3 +45,13 @@ In principle, any function should be allocated to a behavioral component, itself
 * a behavioral or physical port carried directly by the system (only in system needs analysis) or an actor.
 
 ![](images/Representation.png)
+
+## Tables chapter 23
+In Tables 23.3–23.5, the concepts added or renamed from one perspective to the next are given in bold.
+
+![](images/Table1.png)
+![](images/Table2.png)
+![](images/Table3.png)
+
+## Traceability between model elements
+![](images/Table1.png)
