@@ -12,14 +12,22 @@ in the previous operational analysis (OA) and/or in the form of requirements exp
 * **Product building strategy** : “What is expected of each component, and the conditions of its integration into
 the system”.
 
-## FUNCTIONAL ANALYSIS (chap. 4)
-* **Function** : A function is an action, an operation or a service performed by one of the key players (actors), the system or one of its components, contributing to its behavior.
+## FUNCTIONAL ANALYSIS 
+* **Function** : A function is an action, an operation or a service performed by one of the key players (actors), the system or one of its components, contributing to its behavior. (chap. 4)
+
+Personal note : According to what perspective they are in, Functions are called Logical Functions (Logical Architecture), System Functions (System needs analysis), Physical functions (Physical Architecture)... but they do not have the same properties ... Same for Logical Component, Physical component ...
+
+
 * **Functional exchanges** : Functional exchanges assume explicit exchanges, whose nature is expressed through their name, between producer and consumer functions. A functional exchange is a possible interaction between a source function and a destination function, likely to transmit exchange items through their output and input ports, respectively.
 A functional exchange is oriented: it links a single output port to a single input port. (chap. 17)
+* **Behavioral Exchanges** : A functional exchange between two functions allocated to two behavioral components should be implemented by one and only one behavioral exchange between these two components. The behavioral exchange references all the functional exchanges it implements. (chap. 20) 
 
-## COMPONENT (chap. 19)
-* **Component** : A component is a constituent part of the system, contributing to its behavior and/or properties, along with other components and actors external to the system.
-* **Logical Component** (chap.7 p.99) :  The system is broken down into principle components called logical components. The term “component” is understood here in the general sense, as a constituent of the system at this level; it can later be implemented as a subsystem (or several), equipment, one or more mechanical parts or assemblies, one or more electronic cards, a software program itself eventually distributed or even a human contributor.
+## COMPONENT
+* **Component** : A component is a constituent part of the system, contributing to its behavior and/or properties, along with other components and actors external to the system. (chap. 19)
+* **Logical Component** :  The system is broken down into principle components called logical components. The term “component” is understood here in the general sense, as a constituent of the system at this level; it can later be implemented as a subsystem (or several), equipment, one or more mechanical parts or assemblies, one or more electronic cards, a software program itself eventually distributed or even a human contributor. (chap.7 p.99
 
-
-Note : According to what perspective they are in, Functions are called Logical Functions (Logical Architecture), System Functions (System needs analysis), Physical functions (Physical Architecture)... but they do not have the same properties ...
+## REPRESENTATION PRINCIPLE (chap. 20)
+In principle, any function should be allocated to a behavioral component, itself hosted by a hosting component, which can be carried by the system or by an external actor. A simplification could authorize: 
+* a function allocated directly to the system (only in system needs analysis) or to an actor;
+* a behavioral component hosted directly by the system (only in logical architecture) or by an actor;
+* a behavioral or physical port carried directly by the system (only in system needs analysis) or an actor.
