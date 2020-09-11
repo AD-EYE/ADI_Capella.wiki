@@ -54,4 +54,4 @@ In Tables 23.3–23.5, the concepts added or renamed from one perspective to the
 ![](images/Table3.png)
 
 ## Traceability between model elements
-![](images/Table1.png)
+![](images/Table4.png)
