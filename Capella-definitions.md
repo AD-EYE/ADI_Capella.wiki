@@ -22,9 +22,21 @@ Personal note : According to what perspective they are in, Functions are called 
 A functional exchange is oriented: it links a single output port to a single input port. (chap. 17)
 * **Behavioral Exchanges** : A functional exchange between two functions allocated to two behavioral components should be implemented by one and only one behavioral exchange between these two components. The behavioral exchange references all the functional exchanges it implements. (chap. 20) 
 
-## COMPONENT
+## STRUCTURE ANALYSIS
 * **Component** : A component is a constituent part of the system, contributing to its behavior and/or properties, along with other components and actors external to the system. (chap. 19)
-* **Logical Component** :  The system is broken down into principle components called logical components. The term “component” is understood here in the general sense, as a constituent of the system at this level; it can later be implemented as a subsystem (or several), equipment, one or more mechanical parts or assemblies, one or more electronic cards, a software program itself eventually distributed or even a human contributor. (chap.7 p.99
+
+Logical Component :  The system is broken down into principle components called logical components. The term “component” is understood here in the general sense, as a constituent of the system at this level; it can later be implemented as a subsystem (or several), equipment, one or more mechanical parts or assemblies, one or more electronic cards, a software program itself eventually distributed or even a human contributor. (chap.7 p.99)
+
+* **Behavioral component** : A behavioral component is a system component, responsible for carrying out
+some of the functions devolved to the system, by interacting with its other
+behavioral components and external actors. (chap. 19)
+
+* **Hosting physical component** : A hosting physical component is a component hosting a number of behavioral components, providing them with the resources they require to function and to interact with their environment. (chap.19)
+
+* **Physical Link** : A physical link is a means of communication, transport or routing between two
+hosting physical components, used as a support for behavioral exchanges. (chap. 19)
+
+* **Behavioral exchange** : A behavioral exchange is a possible interaction between a source behavioral component and a destination behavioral component, likely to transmit exchange items via their ports. (chap.19)
 
 ## REPRESENTATION PRINCIPLE (chap. 20)
 In principle, any function should be allocated to a behavioral component, itself hosted by a hosting component, which can be carried by the system or by an external actor. A simplification could authorize: 
