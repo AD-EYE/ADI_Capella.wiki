@@ -32,4 +32,4 @@ In principle, any function should be allocated to a behavioral component, itself
 * a behavioral component hosted directly by the system (only in logical architecture) or by an actor;
 * a behavioral or physical port carried directly by the system (only in system needs analysis) or an actor.
 
-![](images/Representation.PNG)
+![](images/Representation.png)
