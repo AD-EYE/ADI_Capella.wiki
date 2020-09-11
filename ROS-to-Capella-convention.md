@@ -24,7 +24,7 @@ Please note that, nonetheless, that representation is not flawless. If TopicA wa
 The definition of MotherFunction is less clear than FE and LC. The choice as been made to group some nodes into a motherfunction : the purpose of that is only to display a clearer representation.
 
 ### Logical Component (LC) and Component Exchange (CE)
-Functions are also grouped in logical Component. Although those nodes are separated physically, there is a logical distinctions between  them. For instance, a logical function could belong to Autoware or to the safety channel, meanwhile there are still physically running on the same computer.
+Functions are also grouped in logical Component. Although those nodes are not separated physically, there is a logical distinctions between  them. For instance, a logical function could belong to Autoware or to the safety channel, meanwhile there are still physically running on the same computer. On the contrary, two nodes could be physically seperated (drive PX2, current state of the project), but still belong to the same logical component.
 This distinction leads to communication between component. This is represented with Component Exchanges.
 Please also note that a logical function cannot exist outside a Logical component.
 
