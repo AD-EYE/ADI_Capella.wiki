@@ -20,7 +20,15 @@ Personal note : According to what perspective they are in, Functions are called 
 
 * **Functional exchanges** : Functional exchanges assume explicit exchanges, whose nature is expressed through their name, between producer and consumer functions. A functional exchange is a possible interaction between a source function and a destination function, likely to transmit exchange items through their output and input ports, respectively.
 A functional exchange is oriented: it links a single output port to a single input port. (chap. 17)
-* **Behavioral Exchanges** : A functional exchange between two functions allocated to two behavioral components should be implemented by one and only one behavioral exchange between these two components. The behavioral exchange references all the functional exchanges it implements. (chap. 20) 
+* **Behavioral Exchanges** : A functional exchange between two functions allocated to two behavioral components should be implemented by one and only one behavioral exchange between these two components. The behavioral exchange references all the functional exchanges it implements. (chap. 20)
+
+* **Mother Function** : Several functions can be grouped into a mother function (they are then called
+subfunctions, or daughter functions, of this function). Symmetrically, a function can
+be refined into several functions. This grouping is not a strong structural
+decomposition relationship; function grouping only forms a synthetic representation
+of these, essentially for documentary purposes. Generally, in a finalized model only
+the leaf functions (without subfunctions) refer to and carry the functional
+description expected. 
 
 ## STRUCTURE ANALYSIS
 * **Component** : A component is a constituent part of the system, contributing to its behavior and/or properties, along with other components and actors external to the system. (chap. 19)
