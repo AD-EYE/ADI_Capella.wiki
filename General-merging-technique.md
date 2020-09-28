@@ -2,7 +2,7 @@
 That being said, there are techniques to merge two or more project into one, according to Capella developers.
 
 ## Using libraries
-A Capella project can reference an unlimited amount of libraries. Once it is done, elements from the library can be drag and dropped on a diagram. However, by doing so it won't really add anything to the Capella model, but only references and dependencies to the library. 
+A Capella project can reference an unlimited amount of libraries. Once it is done, elements from the library can be dragged and dropped on a diagram. However, by doing so, it won't really add anything to the Capella model, but only references and dependencies to the library. 
 That implies a constant check for consistency between the library and the project. Even with read&write access, modifying the library element does not modify automatically the elements referenced in the project.
 
 For the following instructions, the project P must be merged with project L. Project P will host the elements from project L, that is to say that project L must be turned into a library. 
