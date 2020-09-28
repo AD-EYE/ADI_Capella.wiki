@@ -1,4 +1,4 @@
-**There are no easy way** of importing elements from a Capella project to another.
+**There is no easy way** of importing elements from a Capella project to another.
 That being said, there are techniques to merge two or more project into one, according to Capella developers.
 
 ## Using libraries
