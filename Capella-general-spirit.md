@@ -15,7 +15,7 @@ There are 5 different layers in which a project could (and should) be modeled :
 Thus, to describe the ADI project, the Capella model is made of elements at the Logical Level (Logical Architecture Design), as it is meant to describe software implementation (nodes) and "logical" exchanges between them (topic).
 
 ### Capella model vs. Capella diagrams
-So many objects have been added at the Logical Level. When elements are implemented in Capella, they become part of the Capella model. This is visible in the tree at the left of the screen. However, it is not displayed in nice way, and its associations with other elements are not displayed neither. To make those information appear, an element must be displayed in a diagram. There are a bunch of different diagram, but only a very few are relevant enough for a general understanding.
+Many objects have been added at the Logical Level. When elements are implemented in Capella, they become part of the Capella model. This is visible in the tree at the left of the screen. However, it is not displayed in nice way, and its associations with other elements are not displayed neither. To make those information appear, an element must be displayed in a diagram. There are a variety of diagrams, but only few are relevant enough for a general understanding.
 
 ![Great Capella screenshot](images/Model_and_diagram.PNG)
 
