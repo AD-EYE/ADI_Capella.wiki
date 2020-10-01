@@ -15,3 +15,6 @@ All three parts are not linked to the ADI files and could be useful for any Cape
 
 ### Merging ADI Capella model with the RCVE Capella model
 * [General merging technique](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/General-merging-technique)
+
+### Atrium VP
+* [Two branches : the Capella model and the Atrium Viewpoint](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Two-branches-:-the-Capella-model-and-the-Atrium-Viewpoint)
