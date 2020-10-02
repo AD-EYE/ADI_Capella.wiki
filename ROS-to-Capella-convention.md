@@ -1,4 +1,4 @@
-This page described the Capella object the way it is used in this project, to describe precisely a ROS project. For some wider definitions of all terms, in a strict way, refer to [Capella definitions](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Capella-definitions).
+This page described the Capella objects the way they are used in this model, to describe precisely a ROS project. For some wider definitions of all terms, in a strict way, refer to [Capella definitions](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Capella-definitions).
 
 At the logical level where the project is currently modeled, it is relevant to compare the documentation to an rqt_graph. Indeed, all the nodes should be displayed, as well as their exchanges, that is to say their topics. Then, once the model is complete, it is easy to group nodes into motherfunctions (as it is done with namespace in the rqt) to keep a good readability.
 
