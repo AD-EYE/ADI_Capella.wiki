@@ -20,7 +20,7 @@ The transposition in Capella is clear :
 
 ![](images/BasicExample.png)
 
-Please note that, nonetheless, that representation is not flawless. If TopicA was listened by another node (/listener2), the functional exchanges must be duplicated from /talker to /listener2.
+Please note that, nonetheless, that representation is not flawless. If TopicA was listened by another node (/listener2), the functional exchange /TopicA must be duplicated from /talker to /listener2.
 
 ### MotherFunction
 The definition of MotherFunction is less clear than FE and LC. The choice as been made to group some nodes into a motherfunction : the purpose of that is only to display a clearer representation.
