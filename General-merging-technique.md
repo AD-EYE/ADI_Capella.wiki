@@ -26,6 +26,8 @@ Of course, always store a backup of everything as Capella can behave in some unf
 5. Review the changes in the Diff/Merge window. Do not modify the name of the library, let it be L.
 6. Save when all the changes have been either ignored or applied. You can then close L2 and removed it from the workspace.
 
-
+## Current state of the project
+At the moment, ADI is the main project and is referencing the RCVE library with read and write access. That means that in the workspace both files can be modified while modifying only the ADI diagrams.
+Note : for the Atrium viewpoint that might be used later, the library can be processed as well. All the generated objects will nonetheless be stored in the main project and not in a library EMF.
 
 
