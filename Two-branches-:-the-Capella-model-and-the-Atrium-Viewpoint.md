@@ -1,6 +1,6 @@
 At the current time, this repository contains two branches : Atrium_process and ADI_and_RCVE.
 
-* Atrium_process contains the merge of the Capella model of ADI and the RCVE library. On top of that, the release version [] of the Atrium viewpoint is packaged into the Capella software, and some Atrium elements have already been created and processed (currently, only the Failure Mode "Component suddenly stops" is partially processed).
+* Atrium_process contains the merge of the Capella model of ADI and the RCVE library. On top of that, the release version [v1.0.0] of the Atrium viewpoint is packaged into the Capella software, and some Atrium elements have already been created and processed (currently, only the Failure Mode "Component suddenly stops" is partially processed).
 
 * ADI_and_RCVE contains the merge of the Capella model of ADI and the RCVE library only. While the Atrium viewpoint is still packaged in the Capella software, it has never been launched.
 
