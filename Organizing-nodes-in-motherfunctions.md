@@ -1,8 +1,8 @@
-At some point, even in a single component, there are a lot of functions (here nodes). It is way clearer to group then under motherfunction.
+At some point, even in a single component, there are a lot of functions (here nodes). It is way clearer to group then under motherfunctions.
 That sorting is done in the Logical Function BreakDown diagram (LFBD). That diagram already exist in the ADI project, but it can be created as any other diagrams from the Capella Activity explorer.
 
 ### The LFBD diagram
-This diagram is a little bit different from a LAB. Indeed there, **every logical function** must appear on that diagram. That means that you cannot "delete from diagram" any of the functions displayed there. Moreover, every function in the model are automatically created in that file.
+This diagram is a little bit different from a LAB. Indeed there, **every logical function** must appear on that diagram. That means that you cannot "delete from diagram" only any of the functions displayed there. Moreover, every function in the model are automatically created in that file.
 Here is the LFBD of the three nodes (/talker, /listener, /listener2) before any mother function is created.
 
 ![](images/LFBD.png)
