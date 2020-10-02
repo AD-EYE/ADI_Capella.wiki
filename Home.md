@@ -18,3 +18,6 @@ All three parts are not linked to the ADI files and could be useful for any Cape
 
 ### Atrium VP
 * [Two branches : the Capella model and the Atrium Viewpoint](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Two-branches-:-the-Capella-model-and-the-Atrium-Viewpoint)
+
+### Troubleshooting
+Currently known issue : if you git checkout from ADI_and_RCVE to Atrium_process after having opened the aird file, the project might not open because of "missing viewpoint" (but it is still there though...). If you clone the repository again and checkout directly onto Atrium_process it will fix the issue. 
