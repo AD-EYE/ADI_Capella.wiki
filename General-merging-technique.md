@@ -22,7 +22,7 @@ Of course, always store a backup of everything as Capella can behave in some unf
 1. First, rename the project L (for example into Project L2). To do so, in the Capella explorer, rename the .afm, .aird, .melodymodeller, and the folder.
 2. Turn project L2 into a library according to [this forum page](https://polarsys.org/forums/index.php/m/2425/?srch=library#msg_2425).
 3. Open project L2 in the workspace with Project P and Project L.
-4. Select both Project L.aird and Project L2.aird with a control-click, then right-click>Compare With>Each other as Model. This will open the Diff/Merge Tool. Tag project L as modifiable, as the changes will be applied froö L2 to L.
+4. Select both Project L.aird and Project L2.aird with a control-click, then right-click>Compare With>Each other as Model. This will open the Diff/Merge Tool. Tag project L as modifiable, as the changes will be applied from L2 to L.
 5. Review the changes in the Diff/Merge window. Do not modify the name of the library, let it be L.
 6. Save when all the changes have been either ignored or applied. You can then close L2 and removed it from the workspace.
 
