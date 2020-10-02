@@ -6,7 +6,7 @@ The only way of adding an element to the model is to add that element in a diagr
 However, deleting an element from a diagram **does not delete that element from the model**. There are actually two different deletions methods :
 * Delete from Diagram (simple red cross on the toolbar)
 * Delete from Model (double red cross on the toolbar)
-Even if the names are quite explicit, "Delete from Model" remove completely the element. Hopefully, Capella will warn you about it and about all the aftermath of your deletion (unlinked function exchanges, child function...).
+Even if the names are quite explicit, "Delete from Model" remove completely the element. Hopefully, Capella will warn you about it and about the aftermath of your deletion (unlinked function exchanges, child function...).
 
 ![](images/deletion.png)
 
