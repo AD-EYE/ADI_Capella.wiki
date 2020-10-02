@@ -1,6 +1,6 @@
 Welcome to the ADI_Capella wiki!
 
-This wiki is meant to be read is the following order, although it is not mandatory to understand each part.
+This wiki is meant to be read in the following order, although it is not mandatory to understand each part.
 All three parts are not linked to the ADI files and could be useful for any Capella projects. But explanations are heavily biased toward the actual use of Capella for the purpose of the ADI project. 
 
 ### Using Capella as documentation
