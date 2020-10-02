@@ -19,7 +19,7 @@ Many objects have been added at the Logical Level. When elements are implemented
 
 ![Great Capella screenshot](images/Model_and_diagram.PNG)
 
-As you can see in the example above made with a "[LAB] Logical Architecture Blank", some Capella element have been added in the **model** (left), such as LogicalFunction1, LogicalFunction2, LogicalFunction3, LC1, LC2, LC3. However, in the **diagram**, LC1 his not displayed. That example underlines the fact that diagrams are just a way of showing the interactions and relations of a given set of Capella element, but are not always **exhaustive**. In fact, choosing what should be displayed on each diagram is an arbitrary choice made by the person creating the documentation. But the model is always complete.
+As you can see in the example above made with a "[LAB] Logical Architecture Blank", some Capella elements have been added in the **model** (left), such as LogicalFunction1, LogicalFunction2, LogicalFunction3, LC1, LC2, LC3. However, in the **diagram**, LC1 is not displayed. That example underlines the fact that diagrams are just a way of showing the interactions and relations of a given set of Capella element, but are not always **exhaustive**. In fact, choosing what should be displayed on each diagram is an arbitrary choice made by the person creating the documentation. But the model is always complete.
 That being said, if LC1 is added back to the diagram, Capella links everything according to the model :
 
 ![Great Capella screenshot](images/Model_and_diagram_2.PNG)
