@@ -1,4 +1,4 @@
-This page is meant to gather all the definition found in literature about Capella object. Refer to [ROS to Capella convention](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/ROS-to-Capella-convention) for a more detailed description of these objects while used with ROS.
+This page is meant to gather all the definition found in literature about Capella object. Refer to [ROS to Capella convention](https://github.com/AD-EYE/ADI_Capella/wiki/ROS-to-Capella-convention) for a more detailed description of these objects while used with ROS.
 
 Source : Model-based System and Architecture Engineering with the Arcadia Method - Jean-Luc Voirin
 

@@ -1,7 +1,7 @@
 Inevitably, the project will evolve, and the whole system with it. The documentation should follow, ie. the Capella model must follow.
 
 ### Link between model and diagrams, deletion of elements
-As it has been explained in [Capella general spirit](https://gits-15.sys.kth.se/AD-EYE/ADI_Capella/wiki/Capella-general-spirit), diagrams are not always complete, but the model is.
+As it has been explained in [Capella general spirit](https://github.com/AD-EYE/ADI_Capella/wiki/Capella-general-spirit), diagrams are not always complete, but the model is.
 The only way of adding an element to the model is to add that element in a diagram. The place where this element is added is extremely important, as it will be registered as so in the model.
 However, deleting an element from a diagram **does not delete that element from the model**. There are actually two different deletions methods :
 * Delete from Diagram (simple red cross on the toolbar)
